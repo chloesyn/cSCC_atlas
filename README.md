@@ -101,5 +101,3 @@ labels (`celltype_00_lab`, `celltype_0_ref`) would favour RPCA.
 
 #If you use this atlas or method, please cite: *TODO (this work)*.
 
-## License
-#MIT (see `LICENSE`)  Source datasets keep their original licences/terms.
