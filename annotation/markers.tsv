@@ -1,0 +1,102 @@
+celltype	gene	note
+Basal Cells	COL17A1	used
+Basal Cells	KRT5	used
+Basal Cells	KRT14	used
+Basal Cells	KRT15	used
+Keratinocytes	KRT1	used
+Keratinocytes	KRT10	used
+Keratinocytes	KRTDAP	used
+Granular Cells	FLG	used
+Granular Cells	LOR	used
+Proliferating Keratinocytes	MKI67	used
+Proliferating Keratinocytes	TOP2A	used
+Proliferating Keratinocytes	MYBL2	used
+Proliferating Keratinocytes	BUB1	used
+Proliferating Keratinocytes	PLK1	used
+Proliferating Keratinocytes	CCND1	used
+Langerhan Cells	CD207	used
+Langerhan Cells	CD1A	used
+Langerhan Cells	S100B	used
+T Cells	CD3D	used
+T Cells	LTB	used
+T Cells	CD52	used
+T Cells	IL32	used
+T Cells	PTPRC	used
+T Cells	TPSB2	used
+Melanocytes	PMEL	used
+Melanocytes	TYRP1	used
+Melanocytes	MLANA	used
+Melanocytes	DCT	used
+Fibroblasts	DCN	used
+Fibroblasts	COL1A1	used
+Fibroblasts	COL1A2	used
+Fibroblasts	LUM	used
+Fibroblasts	PDGFRA	used
+Myeloid Cells	HLA-DRB1	used
+Myeloid Cells	HLA-DQB2	used
+Endothelial Cells	TFF3	used
+Endothelial Cells	CLDN5	used
+Endothelial Cells	PECAM1	used
+Endothelial Cells	LYVE1	used
+B Cells	IGLL5	used
+B Cells	MS4A1	used
+B Cells	CD79A	used
+B Cells	MZB1	used
+B Cells	PXK	used
+B Cells	CD74	used
+Macrophages	CD163	used
+Macrophages	CD68	used
+Macrophages	LYZ	used
+Macrophages	AIF1	used
+Macrophages	HLA-DRA	used
+Macrophages	ITGAX	used
+Macrophages	CD14	used
+MDSC	S100A8	used
+MDSC	S100A9	used
+MDSC	TREM1	used
+Dendritic Cells	CD1C	used
+Dendritic Cells	CLEC10A	used
+Dendritic Cells	CLEC9A	used
+Dendritic Cells	XCR1	used
+Dendritic Cells	LAMP3	used
+mature Dendritic Cells	CCR7	used
+Dendritic Cells	FSCN1	used
+Dendritic Cells	AXL	used
+Dendritic Cells	IGFBP5	used
+Dendritic Cells	PPP1R14A	used
+plasmacytoid Dendritic Cells	CLEC4C	used
+plasmacytoid Dendritic Cells	IL3RA	used
+migrating Dendritic Cells	CCR7	duplicate_key_ignored_in_original
+migrating Dendritic Cells	CCL19	used
+vascular Endothelial Cells	SELE	used
+vascular Endothelial Cells	VWF	used
+vascular Endothelial Cells	CDH5	used
+lymphatic Endothelial Cells	CCL21	used
+lymphatic Endothelial Cells	ANGPT2	used
+Pericytes	ACTA2	used
+Pericytes	RGS5	used
+Pericytes	PDGFRB	used
+Pericytes	TAGLN	used
+Pericytes	MYH11	used
+Pericytes	CNN1	used
+Pericytes	TPM2	used
+Mast Cells	TPSAB1	used
+Mast Cells	FCER1G	used
+Mast Cells	CPA3	used
+Mast Cells	TPSB2	duplicate_key_ignored_in_original
+Erythrocytes	HBA1	used
+Erythrocytes	HBA2	used
+Erythrocytes	HBB	used
+Schwann Cells	CRYAB	used
+Schwann Cells	GPM6B	used
+CAF	FAP	used
+CAF	COL3A1	used
+CAF	C3	used
+CAF	IGF1	used
+CAF	MMP11	used
+CAF	WNT5A	used
+Merkel Cells	CHGA	used
+Merkel Cells	FLI1	used
+PSC	SOX2	used
+PSC	NCOA5	used
+PSC	NANOG	used

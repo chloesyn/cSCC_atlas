@@ -1,0 +1,37 @@
+# Per-dataset QC thresholds (taken from the original QC scripts) and provenance
+datasets:
+  ji:      {accession: GSE144236, qc: {min_features: 200, max_features: 6000, max_percent_mt: 10}}
+  schutz:  {accession: "GSE218170 (GSM6735856-66; verify series ID)", qc: {min_features: 200, max_features: 7000, min_counts: 500, max_percent_mt: 20}}
+  zou:     {accession: "TODO series ID; samples GSM5788491-GSM5788503", qc: {min_features: 200, max_features: 7000, min_counts: 500, max_percent_mt: 20}}
+clustering:
+  round1_resolution: 0.7   # cluster, then drop junk clusters
+  round2_resolution: 0.3   # recluster, drop again, then assign celltype_0
+  hvg: 2000
+  pca_dims: 30
+  regress: [percent.mt]
+schutz_samples:   # GEO sample -> script name
+  GSM6735856: EH1_s1
+  GSM6735857: EH2_s2
+  GSM6735858: EH3_s3
+  GSM6735859: BD1_s4
+  GSM6735860: BD2_s5
+  GSM6735861: BD3_s6
+  GSM6735862: cSCC1_s7
+  GSM6735863: cSCC2_s8
+  GSM6735864: cSCC3_s9
+  GSM6735865: cSCC4_s10
+  GSM6735866: cSCC5_s11
+zou_samples:      # GEO sample -> script name (P3_S6_AK was excluded from the atlas)
+  GSM5788491: P1_S1_AK
+  GSM5788492: P1_S2_NORMAL
+  GSM5788493: P2_S3_AK
+  GSM5788494: P2_S4_SCCIS
+  GSM5788495: P2_S5_NORMAL
+  GSM5788496: P3_S6_AK_EXCLUDED
+  GSM5788497: P3_S7_NORMAL
+  GSM5788498: P4_S8_cSCC
+  GSM5788499: P4_S9_NORMAL
+  GSM5788500: P5_S10_cSCC
+  GSM5788501: P5_S11_NORMAL
+  GSM5788502: P6_S12_cSCC
+  GSM5788503: P6_S13_NORMAL

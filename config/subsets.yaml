@@ -1,0 +1,27 @@
+# Cell-type subset re-integrations (replaces epithelial_integration.R and final_integration_perCellType.R)
+common:
+  nfeatures: 2000
+  dims: 30
+  regress: [percent.mt]
+  min_cells_per_sample: 50       # samples with fewer cells in the subset are dropped (logged)
+subsets:
+  epithelial:                    # epithelial_integration.R (INTEGRATED_mar26_rpca_epithelial)
+    source_col: celltype_00_lab
+    values: [Epithelial]
+    per_condition: false
+    k_anchor: 10
+    k_weight: 25                 # capped automatically by the smallest sample
+    use_reference_samples: true  # original used positional reference c(1,2,4,7,13,15,17,28,31,37,39); here: is_reference from samples.csv
+    resolutions: [0.3, 0.7]
+    find_markers: true
+  keratinocytes_per_condition:   # final_integration_perCellType.R
+    source_col: celltype_0_ref
+    values: [Keratinocytes]
+    per_condition: true
+    condition_col: tum.normal
+    conditions: [NORMAL, AK, SCCIS/BD, cSCC]
+    k_anchor: 10
+    k_weight: 100
+    use_reference_samples: false
+    resolutions: [0.5, 0.7]
+    find_markers: false

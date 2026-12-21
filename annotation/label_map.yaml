@@ -1,0 +1,13 @@
+# fine marker-table cell type -> coarse atlas label (celltype_0 / celltype_0_ref level)
+# Marker types with no coarse equivalent map to "Other" and are reported separately.
+Keratinocytes: [Keratinocytes, Basal Cells, Proliferating Keratinocytes, Granular Cells]
+Fibroblasts: [Fibroblasts, CAF]
+Endothelial Cells: [Endothelial Cells, vascular Endothelial Cells, lymphatic Endothelial Cells]
+Myeloid Cells: [Myeloid Cells, Macrophages, Dendritic Cells, mature Dendritic Cells, migrating Dendritic Cells, plasmacytoid Dendritic Cells, MDSC, Langerhan Cells]
+T Cells: [T Cells]
+B Cells: [B Cells]
+Mast Cells: [Mast Cells]
+Pericytes: [Pericytes]
+Melanocytes: [Melanocytes]
+Erythrocytes: [Erythrocytes]
+Other: [Schwann Cells, Merkel Cells, PSC]   # PSC markers are SOX2/NANOG/NCOA5 (stem-like): no coarse match

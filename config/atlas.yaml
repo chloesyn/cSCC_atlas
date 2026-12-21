@@ -1,0 +1,32 @@
+atlas_version: INTEGRATED_nov25_rpca     # one versioned name for the final object (was mar24/nov25/mar26)
+input_dir: data/per_sample_rds           # output dir of workflow/02_qc_filter_annotate.R (+ lab samples if included)
+output_dir: results
+include_unpublished: false               # s39/s40 (in-house) are excluded from a public release
+batch_key: patient_id2
+integration:
+  nfeatures_per_sample: 3000
+  regress: [percent.mt]
+  dims: 30
+  k_anchor: 20
+  reduction: rpca
+  cluster_resolutions: [0.3, 0.5]
+  seed: 1
+export:
+  dir: results/export                    # written by 05, read by 06/07
+  meta_cols: [patient_id2, sample_key, dataset, project, tum.normal, sample, celltype_0, celltype_00_lab, celltype_0_ref]
+benchmark:
+  # celltype_0 = per-sample annotation made BEFORE integration, so it does not favour any method.
+  # celltype_00_lab / celltype_0_ref come from RPCA clusters and would bias the benchmark towards RPCA.
+  label_key: celltype_0
+  n_hvg: 2000
+  n_pcs: 30
+  scvi: {n_layers: 2, n_latent: 30, max_epochs: 400}
+  subsample_cells: null                  # e.g. 100000 for a stratified-by-batch subsample
+scrublet:                                # per batch (patient_id2), on raw counts
+  min_counts: 2
+  min_cells: 3
+  min_gene_variability_pctl: 85
+  n_prin_comps: 30
+  threshold_cap: 0.4                     # original: if automatic threshold > 0.4 ...
+  threshold_override: 0.3                # ... use 0.3 instead
+  min_cells_per_batch: 200               # smaller batches are skipped (score = NaN)

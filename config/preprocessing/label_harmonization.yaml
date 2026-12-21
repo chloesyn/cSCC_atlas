@@ -1,0 +1,5 @@
+# Inconsistent labels found across the three per-sample celltype_0 maps -> canonical label
+Endothelial: Endothelial Cells
+Myeloids: Myeloid Cells
+# Schutz uses 'multiplets' (and cluster_annot.txt uses 'remove'): drop these cells
+drop: [multiplets, remove]

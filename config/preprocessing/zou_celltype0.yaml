@@ -1,0 +1,238 @@
+dataset: zou
+resolution_for_celltype_0: 0.3
+filter_out_clusters_round1:
+  P6_S13_NORMAL:
+  - 7
+  - 15
+  P6_S12_cSCC:
+  - 11
+  - 19
+  - 20
+  P5_S11_NORMAL:
+  - 9
+  P5_S10_cSCC:
+  - 3
+  - 8
+  - 14
+  - 17
+  P4_S9_NORMAL:
+  - 5
+  - 14
+  P4_S8_cSCC:
+  - 15
+  - 17
+  P3_S7_NORMAL:
+  - 16
+  P2_S5_NORMAL:
+  - 4
+  - 5
+  - 20
+  - 23
+  P2_S4_SCCIS:
+  - 25
+  P2_S3_AK:
+  - 10
+  - 12
+  - 13
+  - 22
+  P1_S2_NORMAL:
+  - 14
+  P1_S1_AK:
+  - 16
+filter_out_clusters_round2:
+  P6_S13_NORMAL: []
+  P6_S12_cSCC:
+  - 9
+  P5_S11_NORMAL: []
+  P5_S10_cSCC:
+  - 10
+  P4_S9_NORMAL: []
+  P4_S8_cSCC: []
+  P3_S7_NORMAL: []
+  P2_S5_NORMAL: []
+  P2_S4_SCCIS: []
+  P2_S3_AK: []
+  P1_S2_NORMAL: []
+  P1_S1_AK: []
+celltype_0:
+  P6_S13_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Myeloids
+    6: Keratinocytes
+    7: Melanocytes
+    8: T Cells
+    9: Keratinocytes
+    10: Myeloids
+  P6_S12_cSCC:
+    0: Endothelial Cells
+    1: T Cells
+    2: T Cells
+    3: Pericytes
+    4: Myeloids
+    5: Fibroblasts
+    6: Keratinocytes
+    7: Keratinocytes
+    8: B Cells
+    10: Keratinocytes
+    11: Keratinocytes
+    12: Erythrocytes
+    13: Melanocytes
+  P5_S11_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Myeloids
+    7: Keratinocytes
+    8: T Cells
+    9: Melanocytes
+    10: Fibroblasts
+  P5_S10_cSCC:
+    0: Keratinocytes
+    1: T Cells
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Myeloids
+    5: T Cells
+    6: T Cells
+    7: T Cells
+    8: Fibroblasts
+    9: Keratinocytes
+    11: Endothelial Cells
+    12: Myeloids
+    13: B Cells
+    14: Mast Cells
+    15: Keratinocytes
+  P4_S9_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Melanocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Keratinocytes
+    7: Keratinocytes
+    8: Myeloids
+    9: Keratinocytes
+    10: T Cells
+  P4_S8_cSCC:
+    0: Keratinocytes
+    1: Mast Cells
+    2: T Cells
+    3: Pericytes
+    4: Keratinocytes
+    5: T Cells
+    6: Endothelial Cells
+    7: Fibroblasts
+    8: T Cells
+    9: Keratinocytes
+    10: Myeloids
+    11: Melanocytes
+    12: Keratinocytes
+    13: Keratinocytes
+  P3_S7_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Myeloids
+    7: Melanocytes
+    8: Myeloids
+    9: T Cells
+    10: Keratinocytes
+    11: Keratinocytes
+  P2_S5_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: T Cells
+    5: Keratinocytes
+    6: Fibroblasts
+    7: Myeloids
+    8: Melanocytes
+    9: Endothelial Cells
+    10: Keratinocytes
+    11: Myeloids
+    12: Pericytes
+    13: Endothelial Cells
+    14: Keratinocytes
+  P2_S4_SCCIS:
+    0: Fibroblasts
+    1: Endothelial Cells
+    2: Pericytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Keratinocytes
+    7: Endothelial Cells
+    8: Myeloids
+    9: Keratinocytes
+    10: Keratinocytes
+    11: Myeloids
+    12: Fibroblasts
+    13: Myeloids
+    14: Myeloids
+    15: Mast Cells
+  P2_S3_AK:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Melanocytes
+    5: Keratinocytes
+    6: Keratinocytes
+    7: Keratinocytes
+    8: Myeloids
+    9: Keratinocytes
+    10: T Cells
+    11: Fibroblasts
+    12: Keratinocytes
+    13: Keratinocytes
+    14: Endothelial Cells
+  P1_S2_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Melanocytes
+    6: Myeloids
+    7: Keratinocytes
+    8: T Cells
+    9: Keratinocytes
+    10: Keratinocytes
+    11: Keratinocytes
+    12: Keratinocytes
+    13: Keratinocytes
+  P1_S1_AK:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: T Cells
+    5: Keratinocytes
+    6: Melanocytes
+    7: Fibroblasts
+    8: Keratinocytes
+    9: Myeloids
+    10: Keratinocytes
+    11: Keratinocytes
+    12: T Cells
+    13: Endothelial Cells
+    14: Keratinocytes
+    15: B Cells
+    16: T Cells
+    17: Keratinocytes
+    18: Keratinocytes
+    19: Mast Cells
+note: original script has a duplicate re-filter of P6_S12_cSCC (flt[1]) and a special-case
+  recluster of P6_S12_cSCC at 0.3; P3_S6_AK is processed separately (AK_cmd.R)

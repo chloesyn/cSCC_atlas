@@ -1,0 +1,22 @@
+name: cscc-atlas
+channels: [conda-forge, bioconda, defaults]
+dependencies:
+  - python=3.11
+  - r-base=4.3
+  - r-seurat>=5
+  - r-yaml
+  - r-matrix
+  - r-cluster
+  - r-ggplot2
+  - r-remotes        # then: remotes::install_github("satijalab/seurat-wrappers")  (FastMNN), bioconda batchelor
+  - bioconductor-batchelor
+  - scanpy
+  - scikit-misc      # seurat_v3 HVGs
+  - harmonypy
+  - pyyaml
+  - pip
+  - pip:
+      - scvi-tools
+      - scib-metrics
+      - scrublet
+      - scikit-learn

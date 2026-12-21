@@ -1,0 +1,231 @@
+dataset: ji
+resolution_for_celltype_0: 0.3
+filter_out_clusters_round1:
+  P1_jietal_cSCC: []
+  P2_jietal_cSCC:
+  - 3
+  - 11
+  - 13
+  P2_jietal_NORMAL:
+  - 12
+  - 13
+  - 14
+  P3_jietal_NORMAL: []
+  P4_jietal_cSCC:
+  - 17
+  - 18
+  P5_jietal_cSCC:
+  - 8
+  - 9
+  P6_jietal_cSCC:
+  - 8
+  - 9
+  - 13
+  P6_jietal_NORMAL:
+  - 9
+  P7_jietal_cSCC:
+  - 9
+  - 10
+  P7_jietal_NORMAL: []
+  P8_jietal_cSCC: []
+  P9_jietal_cSCC:
+  - 8
+  P9_jietal_NORMAL:
+  - 12
+  - 17
+  P10_jietal_cSCC:
+  - 14
+  P10_jietal_NORMAL:
+  - 9
+filter_out_clusters_round2:
+  P1_jietal_cSCC: []
+  P2_jietal_cSCC: []
+  P2_jietal_NORMAL:
+  - 11
+  P3_jietal_NORMAL: []
+  P4_jietal_cSCC:
+  - 11
+  P5_jietal_cSCC:
+  - 7
+  P6_jietal_cSCC: []
+  P6_jietal_NORMAL: []
+  P7_jietal_cSCC: []
+  P7_jietal_NORMAL: []
+  P8_jietal_cSCC: []
+  P9_jietal_cSCC: []
+  P9_jietal_NORMAL: []
+  P10_jietal_cSCC: []
+  P10_jietal_NORMAL: []
+celltype_0:
+  P1_jietal_cSCC:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Melanocytes
+    5: Myeloid Cells
+    6: Keratinocytes
+  P2_jietal_cSCC:
+    0: Myeloid Cells
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Myeloid Cells
+    5: Keratinocytes
+    6: T Cells
+    7: Myeloid Cells
+    8: Myeloid Cells
+    9: Endothelial Cells
+    10: Endothelial Cells
+    11: Fibroblasts
+    12: Melanocytes
+  P2_jietal_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: T Cells
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Melanocytes
+    6: Keratinocytes
+    7: Myeloid Cells
+    8: Myeloid Cells
+    9: Endothelial Cells
+    10: Fibroblasts
+  P3_jietal_NORMAL:
+    0: Myeloid Cells
+    1: T Cells
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Myeloid Cells
+    5: Myeloid Cells
+    6: Fibroblasts
+    7: Myeloid Cells
+    8: Endothelial
+    9: Pericytes
+  P4_jietal_cSCC:
+    0: Myeloid Cells
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Keratinocytes
+    7: Melanocytes
+    8: Myeloid Cells
+    9: Myeloid Cells
+    10: Myeloid Cells
+    11: Myeloid Cells
+    12: Keratinocytes
+  P5_jietal_cSCC:
+    0: Myeloid Cells
+    1: T Cells
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Myeloid Cells
+    5: B Cells
+    6: Myeloid Cells
+    7: Myeloid Cells
+    8: Myeloid Cells
+    9: Myeloid Cells
+  P6_jietal_cSCC:
+    0: Keratinocytes
+    1: Myeloid Cells
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Keratinocytes
+    5: Myeloid Cells
+    6: Keratinocytes
+    7: T Cells
+    8: Fibroblasts
+    9: Myeloid Cells
+    10: B Cells
+    11: Myeloid Cells
+  P6_jietal_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Myeloid Cells
+    6: Myeloid Cells
+    7: Fibroblasts
+    8: T Cells
+    9: Myeloid Cells
+    10: Endothelial Cells
+  P7_jietal_cSCC:
+    0: Myeloid Cells
+    1: Myeloid Cells
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Myeloid Cells
+    6: Myeloid Cells
+    7: T Cells
+    8: Myeloid Cells
+  P7_jietal_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Myeloid Cells
+    3: Keratinocytes
+    4: Myeloid Cells
+    5: Keratinocytes
+    6: Keratinocytes
+    7: T Cells
+    8: Melanocytes
+  P8_jietal_cSCC:
+    0: Keratinocytes
+    1: Myeloid Cells
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Myeloid Cells
+    5: T Cells
+    6: T Cells
+    7: Keratinocytes
+    8: Fibroblasts
+    9: Myeloid Cells
+    10: B Cells
+  P9_jietal_cSCC:
+    0: Myeloid Cells
+    1: Myeloid Cells
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Myeloid Cells
+    5: Keratinocytes
+    6: Myeloid Cells
+    7: Myeloid Cells
+    8: Myeloid Cells
+  P9_jietal_NORMAL:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Keratinocytes
+    5: Myeloid Cells
+    6: T Cells
+    7: Endothelial Cells
+    8: T Cells
+    9: Fibroblasts
+    10: Melanocytes
+  P10_jietal_cSCC:
+    0: Keratinocytes
+    1: Keratinocytes
+    2: Fibroblasts
+    3: Myeloid Cells
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Fibroblasts
+    7: Keratinocytes
+    8: Myeloid Cells
+    9: Myeloid Cells
+    10: Keratinocytes
+    11: B Cells
+    12: Melanocytes
+  P10_jietal_NORMAL:
+    0: Keratinocytes
+    1: Myeloid Cells
+    2: Keratinocytes
+    3: Keratinocytes
+    4: Keratinocytes
+    5: Keratinocytes
+    6: Myeloid Cells
+    7: Melanocytes

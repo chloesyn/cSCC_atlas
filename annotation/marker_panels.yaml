@@ -1,0 +1,405 @@
+atlas_panel:
+  fibroblast:
+  - DCN
+  - COL6A2
+  - C1S
+  - CCDC80
+  - COL6A1
+  - SOD3
+  - COL1A2
+  - GSN
+  - S100A6
+  - FBLN1
+  epithelial:
+  - DSP
+  - S100A14
+  - KRT14
+  - LY6D
+  - DMKN
+  - KRT5
+  - AQP3
+  - LGALS7B
+  - DSC3
+  - TACSTD2
+  keratinocyte:
+  - DSP
+  - S100A14
+  - AQP3
+  - KRT14
+  - KRT5
+  - LY6D
+  - DMKN
+  - TACSTD2
+  - LGALS7B
+  - CXCL14
+  endothelial:
+  - TM4SF1
+  - SPARCL1
+  - RCAN1
+  - PLVAP
+  - ESAM
+  - CLDN5
+  - EMCN
+  - CD59
+  - RHOC
+  - GNG11
+  melanocyte:
+  - MLANA
+  - DCT
+  - PMEL
+  - TYRP1
+  - QPCT
+  - CAPN3
+  - MITF
+  - PLP1
+  - NSG1
+  - CD59
+  pericyte:
+  - ITGA8
+  - SNRNP48
+  - JMJD7-PLA2G4B
+  - HSPA2
+  - MOG
+  - ALDH3B1
+  - ST3GAL2
+  - LINC01355
+  - RAB3D
+  - ZFAND6
+  merkel:
+  - KRT14
+  - FXYD3
+  - KRT5
+  - DSP
+  - ATP1B3
+  - TACSTD2
+  - KRT10
+  - AQP3
+  - DMKN
+  - DEFB1
+  leukocyte:
+  - IL7R
+  - CD3E
+  - SPOCK2
+  - CD2
+  macrophage:
+  - RNASE1
+  - C1QC
+  - C1QA
+  - CD14
+  - CXCL8
+  - CD68
+  - MS4A4A
+  - DAB2
+  - C1QB
+  - FOLR2
+  dendritic:
+  - HLA-DQA1
+  - HLA-DPB1
+  - HLA-DQB1
+  - HLA-DPA1
+  - HLA-DRB1
+  - CCL22
+  - HLA-DRB5
+  - HLA-DRA
+  - IDO1
+  - CXCL16
+  bcell:
+  - MS4A1
+  - CD79A
+  - HLA-DPA1
+  - HLA-DQA1
+  - CD37
+  - HLA-DQB1
+  - TCL1A
+  - HLA-DRA
+  - CD74
+  - HLA-DPB1
+  monocyte:
+  - FCN1
+  - IL1B
+  - S100A9
+  - C1orf162
+  - PLAUR
+  - CTSS
+  - MNDA
+  - S100A8
+  - CD14
+  - C5AR1
+  granulocyte:
+  - SAMSN1
+  - CXCL8
+  - ALOX5AP
+  - NAMPT
+  - BASP1
+  - CD55
+  - MT-RNR2
+  - LCP2
+  - FNDC3B
+  - MT-RNR1
+  mastcell:
+  - TPSB2
+  - TPSAB1
+  - HPGD
+  - IL1RL1
+  - CPA3
+  - KIT
+  - HDC
+  - HPGDS
+  - MT-RNR2
+  - MT-RNR1
+  langerhans:
+  - HLA-DRB1
+  - HLA-DQA1
+  - HLA-DPB1
+  - HLA-DQB1
+  - HLA-DRA
+  - HLA-DPA1
+  - HLA-DQB2
+  - HLA-DRB5
+  - CCL22
+  - TXN
+  myofibroblast:
+  - COL1A1
+  - COL1A2
+  - LUM
+  - COL3A1
+  - PLAC9
+  - DCN
+  - GPC3
+  - PCOLCE
+  - OGN
+  - COL5A2
+  prickle:
+  - DMKN
+  - LY6D
+  - DSP
+  - KRT1
+  - S100A14
+  - KRT10
+  - AQP3
+  - LGALS7B
+  - FXYD3
+  - TACSTD2
+  granular:
+  - DMKN
+  - KRTDAP
+  - SBSN
+  - LGALS7B
+  - KRT10
+  - LYPD3
+  - DSP
+  - CALML5
+  - KRT1
+  - CTNNBIP1
+  basal:
+  - KRT14
+  - KRT5
+  - CXCL14
+  - DST
+  - KRT15
+  - AQP3
+  - DSP
+  - S100A2
+  - COL17A1
+  - HOPX
+  suprabasal_kc:
+  - QPCTL
+  - COPS5
+  - SYTL2
+  - YES1
+  - NTN5
+  - KIAA0319L
+  - GON7
+  - BICDL2
+  - TSPAN11
+  - ELF3
+  sweatGland:
+  - MAGI1
+  - LINGO1
+  - SLC12A2
+  - ESRRG
+  - STK39
+  - PDE4D
+  - NFIB
+  - ZBTB20
+  - TRPS1
+  - FKBP5
+  malignant:
+  - MLPH
+  - SERPINE2
+  - S100A1
+  - S100B
+  - FUT8
+  - KIAA1217
+  - LONP2
+  - MLANA
+  - TFAP2B
+  - PMEL
+  sebaceousGland:
+  - RBM47
+  - AZGP1
+  - ACSBG1
+  - MAST4
+  - TCF12
+  - NFIA
+  - ALCAM
+  - PTPRK
+  - MT-RNR2
+  - FAM160A1
+  neuron:
+  - SPP1
+  - C1QC
+  - CCL3
+  - CCL3L1
+  - CCL4
+  - C1QA
+  - CCL4L2
+  - IL1B
+  - C1QB
+  - CSF1R
+  stemCell:
+  - KRT14
+  - KRT5
+  - CXCL14
+  - DST
+  - KRT15
+  - COL17A1
+  - S100A2
+  - DSP
+  - AQP3
+  - HOPX
+study_panel:
+  basal:
+  - COL17A1
+  - KRT5
+  - KRT14
+  - KRT15
+  spinous_epithelial_KC:
+  - KRT1
+  - KRT10
+  - KRTDAP
+  - KRT5
+  - KRT14
+  granular:
+  - FLG
+  - LOR
+  proliferating_KC:
+  - MKI67
+  - TOP2A
+  - MYBL2
+  - BUB1
+  - PLK1
+  - CCND1
+  Langerhans:
+  - CD207
+  - CD1A
+  - S100B
+  T_cells:
+  - CD3D
+  - LTB
+  - CD52
+  - IL32
+  - PTPRC
+  - TPSB2
+  melanocytes:
+  - PMEL
+  - TYRP1
+  - MLANA
+  - DCT
+  fibroblasts:
+  - DCN
+  - COL1A1
+  - COL1A2
+  - LUM
+  - VIM
+  - PDGFRA
+  myeloid:
+  - LYZ
+  - HLA-DRB1
+  - HLA-DRA
+  - HLA-DQB2
+  B_cells:
+  - IGLL5
+  - MS4A1
+  - CD79A
+  - MZB1
+  - PXK
+  - CD74
+  macrophages:
+  - CD163
+  - CD68
+  - LYZ
+  - AIF1
+  - HLA-DRA
+  - ITGAX
+  - CD14
+  MDSCs:
+  - S100A8
+  - S100A9
+  - TREM1
+  CD1C_DC:
+  - CD1C
+  - CLEC10A
+  CLEC9A_DC:
+  - CLEC9A
+  - XCR1
+  DC:
+  - LAMP3
+  - CCR7
+  - FSCN1
+  mature_DC:
+  - CCR7
+  cDC:
+  - AXL
+  - IGFBP5
+  - PPP1R14A
+  pDC:
+  - CLEC4C
+  - IL3RA
+  migrating_DC:
+  - CCR7
+  - CCL19
+  endothelial:
+  - TFF3
+  - CLDN5
+  - VWF
+  - PECAM1
+  - LYVE1
+  Vascular_EC:
+  - SELE
+  - CLDN5
+  - VWF
+  - CDH5
+  Lymphatic_EC:
+  - CLDN5
+  - CCL21
+  - ANGPT2
+  Pericytes:
+  - ACTA2
+  - RGS5
+  - PDGFRB
+  - TAGLN
+  - MYH11
+  - CNN1
+  - TPM2
+  Mast_Cells:
+  - TPSAB1
+  - FCER1G
+  - CPA3
+  - TPSB2
+  Erythrocytes:
+  - HBA1
+  - HBA2
+  - HBB
+  Schwann_cells:
+  - CRYAB
+  - GPM6B
+  CAFs:
+  - FAP
+  merkel:
+  - CHGA
+  - FLI1
+  pluripotent_stem_cells:
+  - SOX2
+  - NCOA5
+  - NANOG

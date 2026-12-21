@@ -1,0 +1,201 @@
+dataset: schutz
+resolution_for_celltype_0: 0.3
+filter_out_clusters_round1:
+  cSCC5_s11:
+  - 13
+  - 17
+  cSCC4_s10:
+  - 12
+  - 13
+  cSCC3_s9: []
+  cSCC2_s8:
+  - 11
+  - 12
+  cSCC1_s7:
+  - 6
+  - 13
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  BD3_s6:
+  - 3
+  - 10
+  - 19
+  - 20
+  - 21
+  BD2_s5:
+  - 11
+  - 12
+  - 13
+  - 16
+  - 18
+  - 21
+  - 22
+  BD1_s4:
+  - 6
+  - 10
+  - 14
+  - 18
+  - 19
+  - 23
+  - 24
+  EH3_s3: []
+  EH2_s2:
+  - 12
+  - 13
+  - 14
+  EH1_s1:
+  - 11
+  - 14
+  - 16
+  - 17
+  - 18
+  - 20
+filter_out_clusters_round2:
+  cSCC5_s11: []
+  cSCC4_s10: []
+  cSCC3_s9: []
+  cSCC2_s8: []
+  cSCC1_s7: []
+  BD3_s6:
+  - 8
+  BD2_s5: []
+  BD1_s4: []
+  EH3_s3: []
+  EH2_s2: []
+  EH1_s1:
+  - 8
+celltype_0:
+  cSCC5_s11:
+    0: B Cells
+    1: Keratinocytes
+    2: Fibroblasts
+    3: Myeloid Cells
+    4: B Cells
+    5: Endothelial Cells
+    6: T Cells
+    7: Pericytes
+    8: B Cells
+    9: Endothelial Cells
+    10: Melanocytes
+  cSCC4_s10:
+    0: Keratinocytes
+    1: Fibroblasts
+    2: Keratinocytes
+    3: Myeloid Cells
+    4: Keratinocytes
+    5: Endothelial Cells
+    6: Keratinocytes
+    7: T Cells
+    8: Keratinocytes
+    9: B Cells
+    10: Pericytes
+    11: Melanocytes
+  cSCC3_s9:
+    0: Fibroblasts
+    1: Keratinocytes
+    2: Myeloid Cells
+    3: T Cells
+    4: Fibroblasts
+    5: Endothelial Cells
+    6: Pericytes
+    7: Keratinocytes
+    8: Mast Cells
+    9: B Cells
+    10: Myeloid Cells
+  cSCC2_s8:
+    0: Keratinocytes
+    1: T Cells
+    2: Myeloid Cells
+    3: Keratinocytes
+    4: T Cells
+    5: Fibroblasts
+    6: B Cells
+    7: Endothelial Cells
+    8: Keratinocytes
+    9: Mast Cells
+  cSCC1_s7:
+    0: B Cells
+    1: Endothelial Cells
+    2: Fibroblasts
+    3: Myeloid Cells
+    4: Pericytes
+    5: T Cells
+    6: B Cells
+    7: Mast Cells
+    8: Keratinocytes
+  BD3_s6:
+    0: T Cells
+    1: Endothelial Cells
+    2: Myeloid Cells
+    3: Fibroblasts
+    4: Keratinocytes
+    5: Pericytes
+    6: B Cells
+    7: Fibroblasts
+    9: B Cells
+    10: Mast Cells
+    11: Endothelial Cells
+  BD2_s5:
+    0: T Cells
+    1: B Cells
+    2: Fibroblasts
+    3: Myeloid Cells
+    4: B Cells
+    5: Pericytes
+    6: Keratinocytes
+    7: Endothelial Cells
+    8: Myeloid Cells
+    9: Keratinocytes
+    10: Mast Cells
+    11: Melanocytes
+  BD1_s4:
+    0: multiplets
+    1: T Cells
+    2: Fibroblasts
+    3: T Cells
+    4: Myeloid Cells
+    5: Endothelial Cells
+    6: Fibroblasts
+    7: Mast Cells
+    8: Pericytes
+    9: T Cells
+    10: B Cells
+    11: Myeloid Cells
+    12: Myeloid Cells
+    13: Endothelial Cells
+  EH3_s3:
+    0: Fibroblasts
+    1: Myeloid Cells
+    2: Fibroblasts
+    3: Myeloid Cells
+    4: Keratinocytes
+    5: Myeloid Cells
+    6: Pericytes
+    7: B Cells
+    8: Endothelial Cells
+  EH2_s2:
+    0: Fibroblasts
+    1: Fibroblasts
+    2: Myeloid Cells
+    3: Endothelial Cells
+    4: Keratinocytes
+    5: Mast Cells
+    6: T Cells
+  EH1_s1:
+    0: Fibroblasts
+    1: Myeloid Cells
+    2: Keratinocytes
+    3: Pericytes
+    4: Endothelial Cells
+    5: T Cells
+    6: Pericytes
+    7: Fibroblasts
+    9: Myeloid Cells
+    10: Melanocytes
